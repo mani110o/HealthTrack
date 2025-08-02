@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HealthTrack Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>HealthTrack</h2>
+      <nav>
+        <ul>
+          <li><a href="#">Overview</a></li>
+          <li><a href="#">Appointments</a></li>
+          <li><a href="#">Prescriptions</a></li>
+          <li><a href="#">Reports</a></li>
+          <li><a href="#">Settings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <!-- Header -->
+      <header class="header">
+        <div class="profile">
+          <img src="https://via.placeholder.com/40" alt="Patient Profile" />
+          <span>Mani Kandan</span>
+        </div>
+        <div class="notifications">
+          <i class="fas fa-bell"></i>
+        </div>
+      </header>
+
+      <!-- Health Cards -->
+      <section class="cards">
+        <div class="card">
+          <i class="fas fa-heartbeat"></i>
+          <h3>Heart Rate</h3>
+          <p>78 bpm</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-tint"></i>
+          <h3>Blood Pressure</h3>
+          <p>120/80</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-lungs"></i>
+          <h3>Oxygen Level</h3>
+          <p>98%</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-weight"></i>
+          <h3>BMI</h3>
+          <p>22.5</p>
+        </div>
+      </section>
+
+      <!-- Appointments Table -->
+      <section class="appointments">
+        <h2>Appointments</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Doctor</th>
+              <th>Department</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2025-08-03</td>
+              <td>Dr. Smith</td>
+              <td>Cardiology</td>
+              <td>Upcoming</td>
+            </tr>
+            <tr>
+              <td>2025-07-20</td>
+              <td>Dr. Allen</td>
+              <td>General</td>
+              <td>Completed</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Prescriptions -->
+      <section class="prescriptions">
+        <h2>Prescriptions</h2>
+        <ul>
+          <li>Paracetamol - 500mg (Dr. Smith) - 5 Days</li>
+          <li>Vitamin D - 1000 IU (Dr. Allen) - 10 Days</li>
+        </ul>
+      </section>
+
+      <!-- Patient Profile -->
+      <section class="profile-info">
+        <h2>Patient Info</h2>
+        <p><strong>Name:</strong> Mani Kandan</p>
+        <p><strong>Age:</strong> 24</p>
+        <p><strong>Gender:</strong> Male</p>
+        <p><strong>Email:</strong> manikandan@example.com</p>
+        <p><strong>Phone:</strong> +91 9876543210</p>
+        <p><strong>Doctor Assigned:</strong> Dr. Smith</p>
+      </section>
+    </main>
+  </div>
+</body>
+
+</html>
